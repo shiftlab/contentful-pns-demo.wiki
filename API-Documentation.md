@@ -1,6 +1,16 @@
-`POST /api/notify`
+`GET /api`
+Endpoint used to receive a test response.
 
-### Push Notifications from Pushwoosh
+```
+{
+    "name": "contentful-pns-demo",
+    "status": "authenticated",
+    "version": "1.0.0"
+}
+```
+
+
+`POST /api/notify`
 Endpoint used to send a Pushwoosh notification to all registered devices. This endpoint is intended to be used by a Contentful webhook, triggered when certain content is published.
 
 ```
