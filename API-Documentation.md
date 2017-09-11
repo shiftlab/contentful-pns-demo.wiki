@@ -29,7 +29,7 @@ Endpoint used to send a Pushwoosh notification to all registered devices. This e
     "title": {
       "en-US": "Test Notification"
     },
-    "content": {
+    "notificationPayload": {
       "en-US": "This is a notification"
     }
   }
