@@ -1,3 +1,4 @@
+## Test
 `GET /api`
 Endpoint used to receive a test response.
 
@@ -9,7 +10,7 @@ Endpoint used to receive a test response.
 }
 ```
 
-
+## Notifications
 `POST /api/notify`
 Endpoint used to send a Pushwoosh notification to all registered devices. This endpoint is intended to be used by a Contentful webhook, triggered when certain content is published.
 
